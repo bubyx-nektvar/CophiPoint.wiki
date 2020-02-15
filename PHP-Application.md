@@ -5,7 +5,7 @@
 This part of application is temporary and was developed mainly ass prove of concept for mobile application.  
 Is made of simple php pages and class definitions (without any framework). Main purpose is to store and read data from 3 tables (see diagram below) and provide mediator with [MojeID](https://www.mojeid.cz/) that solves some [issues](#mojeid-issues-consideration).
 
-![DB-diagram](TODO)
+![DB-diagram](DB.svg)
 
 ## Libraries
 
