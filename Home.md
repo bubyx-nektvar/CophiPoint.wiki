@@ -15,3 +15,7 @@ Project contains two main parts. First is Xamarin Application ([[for details see
 In graph below you can see main components and theirs relation.
 
 ![App components](GeneralRelation.svg)
+
+## REST API
+
+Communication between mobile and server is defined in apiry. You can import definition from [apiary.apib](https://github.com/bubyx-nektvar/CophiPoint/blob/master/apiary.apib).  
