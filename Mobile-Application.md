@@ -67,17 +67,12 @@ Product search page contains list of all products, and search bar which is filte
 This is most simple page in application that actually display single file HTML in WebView. As mentioned the fail must be single file and any links outside of file are forbidden (won't be loaded). It should be really simple text only with information maybe some *url data* encoded images.
 
 <figure>
-    <figure>
-        <img alt="General info page (iOS)" src="iOS/info.png" width="200"/>
-        <img alt="General info page (Android)" src="droid/info.png" width="200"/>
-    </figure>
+    <img alt="General info page (iOS)" src="iOS/info.png" width="200"/>
+    <img alt="General info page (Android)" src="droid/info.png" width="200"/>
   <figcaption style="text-align: center;">General info page</figcaption>
 </figure>
-
 <figure>
-    <figure>
-        <img alt="Payment info page (iOS)" src="iOS/payments.png" width="200"/>
-        <img alt="Payment info page (Android)" src="droid/payments.png" width="200"/>
-    </figure>
+    <img alt="Payment info page (iOS)" src="iOS/payments.png" width="200"/>
+    <img alt="Payment info page (Android)" src="droid/payments.png" width="200"/>
   <figcaption style="text-align: center;">Payments page</figcaption>
 </figure>
