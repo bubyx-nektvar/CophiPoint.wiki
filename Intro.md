@@ -2,4 +2,9 @@
 
 Purpose of this application is record users consumption of shared food and drinks. So the refill of products is payed buy all based on their usage.
 
-This system is developed for students of unnamed school that share coffee in Czech republic and this way is designed. The idea is to create mobile application that uses for authentication MojeID and store users consumptions in some database that user can see his/her records and administrator can access summary report of all users-products consumption.
+## Normal usage
+
+1. User go to self-service place and take product
+2. User open this application and add record of consumed product
+3. Record is send to server and saved
+4. User see his costs and contributes on total costs
