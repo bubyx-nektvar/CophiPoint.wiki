@@ -24,11 +24,8 @@ The content of page is separated to view that could have paired ViewModel for da
 Application starts on LoginPage. On this page you can sign in/up using MojeId or open HTML page containing general information about purpose of application and other information.  
 In case of sing in/out application use platform specific library for OpenId Connect authentication (AppAuth [iOS](https://www.nuget.org/packages/Xamarin.OpenId.AppAuth.iOS/) / [Android](https://www.nuget.org/packages/Xamarin.OpenId.AppAuth.Android/)). The library  is actually Xamarin wrapper to native libraries [AppAuth-iOS](https://github.com/openid/AppAuth-iOS) and [AppAuth-Android](https://github.com/openid/AppAuth-Android). This way the authentication flow is most secure according platform specific guidelines.
 
-<figure>
-    <img alt="Login page (iOS)" src="iOS/login.png" width="200"/>
-    <img alt="Login page (Android)" src="droid/login.png" width="200"/>
-  <figcaption style="text-align: center;">Login page</figcaption>
-</figure>
+<img alt="Login page (iOS)" src="iOS/login.png" width="200"/>
+<img alt="Login page (Android)" src="droid/login.png" width="200"/>
 
 ### MainPage
 
@@ -36,43 +33,36 @@ Main page is most complex part of application its mainly consists of CarouselVie
 
 #### Main page
 
-<figure >
-    <img alt="Main page (iOS)" src="iOS/main.png" width="200"/>
-    <img alt="Main page (Android)" src="droid/main.png" width="200"/>
-  <figcaption style="text-align: center;">Main page</figcaption>
-</figure>
-<figure>
-    <img alt="Purchase history list (iOS)" src="iOS/history.png" width="200"/>
-    <img alt="Purchase history list (Android)" src="droid/history.png" width="200"/>
-  <figcaption style="text-align: center;">Purchase history list</figcaption>
-</figure>
-<figure>
-    <img alt="Size selection list (iOS)" src="iOS/main-sizes.png" width="200"/>
-    <img alt="Size selection list (Android)" src="droid/main-sizes.png" width="200"/>
-  <figcaption style="text-align: center;">Size selection list</figcaption>
-</figure>
+<img alt="Main page (iOS)" src="iOS/main.png" width="200"/>
+<img alt="Main page (Android)" src="droid/main.png" width="200"/>
+
+#### Purchase history list
+
+<img alt="Purchase history list (iOS)" src="iOS/history.png" width="200"/>
+<img alt="Purchase history list (Android)" src="droid/history.png" width="200"/>
+
+#### Size selection list
+
+<img alt="Size selection list (iOS)" src="iOS/main-sizes.png" width="200"/>
+<img alt="Size selection list (Android)" src="droid/main-sizes.png" width="200"/>
 
 ### ProductSearchPage
 
 Product search page contains list of all products, and search bar which is filtering shown list. After click on item you will be redirected back on main page with selected product. The search bar is looking for product names that contains written phrase (case ignored).
 
-<figure>
-    <img alt="Search page (iOS)" src="iOS/search.png" width="200"/>
-    <img alt="Search page (Android)" src="droid/search.png" width="200"/>
-  <figcaption style="text-align: center;">Product search page</figcaption>
-</figure>
+<img alt="Search page (iOS)" src="iOS/search.png" width="200"/>
+<img alt="Search page (Android)" src="droid/search.png" width="200"/>
 
 ### HtmlPage
 
 This is most simple page in application that actually display single file HTML in WebView. As mentioned the fail must be single file and any links outside of file are forbidden (won't be loaded). It should be really simple text only with information maybe some *url data* encoded images.
 
-<figure>
-    <img alt="General info page (iOS)" src="iOS/info.png" width="200"/>
-    <img alt="General info page (Android)" src="droid/info.png" width="200"/>
-  <figcaption style="text-align: center;">General info page</figcaption>
-</figure>
-<figure>
-    <img alt="Payment info page (iOS)" src="iOS/payments.png" width="200"/>
-    <img alt="Payment info page (Android)" src="droid/payments.png" width="200"/>
-  <figcaption style="text-align: center;">Payments page</figcaption>
-</figure>
+#### General info page
+
+<img alt="General info page (iOS)" src="iOS/info.png" width="200"/>
+<img alt="General info page (Android)" src="droid/info.png" width="200"/>
+
+#### Payments page
+
+<img alt="Payment info page (iOS)" src="iOS/payments.png" width="200"/>
+<img alt="Payment info page (Android)" src="droid/payments.png" width="200"/>
