@@ -1,10 +1,10 @@
-**[Introduction](../Intro)**
+**[Introduction](Intro)**
 
-**[User Guide](../User-Guide)**
+**[User Guide](User-Guide)**
 
 **Developer Guide**
 
-* [Overview](../Home)
-* [Server App](../PHP-Application)
-* [Mobile App](../Mobile-Application)
-* [Authentication](../Auth)
+* [Overview](Home)
+* [Server App](PHP-Application)
+* [Mobile App](Mobile-Application)
+* [Authentication](Auth)
